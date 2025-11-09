@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852137850969",
+    "project_id": "notista-7dec7",
+    "storage_bucket": "notista-7dec7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852137850969:android:1606bf6f3245fcaaf9d948",
+        "android_client_info": {
+          "package_name": "com.example.notista"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQV0SB7tKodx7fwNhK-nJzr74DgTLYMhc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
